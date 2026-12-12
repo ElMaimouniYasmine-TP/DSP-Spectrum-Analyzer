@@ -15,6 +15,7 @@ Ce travail a été mené conjointement par :
 - **Yasmine El Maimouni** — [GitHub](https://github.com/ElMaimouniYasmine-TP)
 - **Hafsa Igrouane** — [GitHub](https://github.com/hafsaigrouane)
 
+
 Les deux membres ont participé à la réalisation du projet, en collaborant tout au long des différentes étapes de son développement.
 
 ## 🔗 Dépôts GitHub
@@ -23,6 +24,7 @@ Le projet est également disponible sur le dépôt de notre collaboratrice :
 
 - [Dépôt de Yasmine](https://github.com/ElMaimouniYasmine-TP/DSP-Spectrum-Analyzer)
 - [Dépôt de Hafsa](https://github.com/hafsaigrouane/DSP-Spectrum-Analyzer)
+- [consulter le compte rendu](compte rendu.pdf)
 
 
 
