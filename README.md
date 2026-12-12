@@ -23,7 +23,7 @@ Le projet est également disponible sur le dépôt de notre collaboratrice :
 
 - [Dépôt de Yasmine](https://github.com/ElMaimouniYasmine-TP/DSP-Spectrum-Analyzer)
 - [Dépôt de Hafsa](https://github.com/hafsaigrouane/DSP-Spectrum-Analyzer)
-- [consulter le compte rendu]
+
 
 
 ## 🌐 Démonstration en ligne
